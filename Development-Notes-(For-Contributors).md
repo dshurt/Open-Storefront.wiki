@@ -15,7 +15,7 @@ Then run this:
 
 Node:
 
-SSL issues:  (For people with proxy who inject new certs into their chain)
+SSL issues:  (For people with using a proxy server which inject new certs into their chain)
 
 npm config set strict-ssl false
 
