@@ -39,3 +39,8 @@ And after that, once you’re run yeoman once through (you’ll notice that bowe
 Sadly, I have yet to find a way to add this to the global bower config… After that you’ll just have to remember that upon first setup, yeoman doesn’t add the “‘strict-ssl’: false” line to the ‘.bowerrc’ file automatically, so you may have to run it twice if you start any scaffolding projects on your own.
 
 
+Ruby Install:
+
+gem sources --add http://rubygems.org  (Add this if having SSL issues)
+gem install compass
+
